@@ -7,10 +7,42 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
+# Dependencies
+node_modules/
+jspm_packages/
+bower_components/
+
+# Build output
+dist/
+dist-ssr/
+build/
+out/
+.next/
+.nuxt/
+.output/
+
+# Environment variables - IMPORTANT
+.env
+.env.*
+!.env.example
+
+# Uploaded files and local data
+uploads/
+data/
+
+# Coverage
+coverage/
+*.lcov
+.nyc_output
+
+# Cache
+.cache/
+.parcel-cache/
+.vite/
+.npm
+.eslintcache
+.stylelintcache
+.pnpm-store
 
 # Editor directories and files
 .vscode/*
@@ -22,6 +54,39 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
-.env
-uploads/
-data/
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# TypeScript
+*.tsbuildinfo
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# npm
+*.tgz
+
+# Yarn
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
+.yarn-integrity
+
+# Firebase
+.firebase/
+
+# Serverless
+.serverless/
+
+# Misc
+.tern-port
+.vscode-test
